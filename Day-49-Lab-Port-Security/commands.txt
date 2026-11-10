@@ -1,0 +1,6 @@
+switchport port-security violation shutdown 
+switchport port-security maximum 1
+switchport port-security aging time 60
+switchport port-security maximum 1
+sw port max 4
+switchport port-security  mac-address sticky

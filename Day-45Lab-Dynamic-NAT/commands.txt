@@ -1,0 +1,5 @@
+access-list 1 permit 172.16.0.0 0.255.255.255
+ip nat pool pool-1 100.0.0.1 100.0.0.2 netmask 255.255.255.0
+ip nat inside source list 1 pool pool-1
+ip nat inside source list 1 interface GigabitEthernet0/0 overload
+do sh run | section nat 
