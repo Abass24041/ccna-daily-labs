@@ -1,0 +1,5 @@
+standby ip 10.0.10.254 
+standby priority 110
+standby ip 10.0.20.254
+spanning-tree vlan 10 root primary 
+spa vl 20 root secondary
